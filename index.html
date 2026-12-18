@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alucard — Portfolio</title>
+
+  <!-- Google Fonts: Montserrat (geometric display & editorial UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <canvas id="preloaderCanvas" class="preloader-canvas"></canvas>
+    <div class="preloader-brand">
+      <span class="preloader-word">Alucard</span><span class="preloader-dot">.</span>
+    </div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg hero-navbar px-3 px-md-4 px-xl-5 py-3 py-lg-4">
+      <div class="container-fluid px-0 align-items-center">
+        <!-- Brand: Alucard • -->
+        <a class="navbar-brand echo-brand d-inline-flex align-items-center gap-2 m-0" href="#home">
+          <span>Alucard</span>
+          <span class="brand-dot" aria-hidden="true"></span>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+          class="navbar-toggler border-0 shadow-none p-1"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#heroNavMenu"
+          aria-controls="heroNavMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="toggler-bars">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+
+        <!-- Center Pill Navigation -->
+        <div class="collapse navbar-collapse justify-content-center" id="heroNavMenu">
+          <div class="nav-pill-shell my-3 my-lg-0 mx-auto">
+            <ul class="navbar-nav hero-nav-list align-items-center gap-1">
+              <li class="nav-item">
+                <a class="nav-link active" href="#home" data-section="HOME">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about" data-section="ABOUT ME">ABOUT ME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#experience" data-section="EXPERIENCE">EXPERIENCE</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#projects" data-section="PROJECTS">PROJECTS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#landing-pages" data-section="LANDING PAGES">LANDING PAGES</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#services" data-section="SERVICES">SERVICES</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Social Pill Bar -->
+        <div class="d-none d-lg-flex align-items-center justify-content-end nav-right-slot">
+          <div class="social-pill-shell d-inline-flex align-items-center gap-3">
+            <a href="https://www.linkedin.com/in/muhammad-touseef-khan-5288a0438/" target="_blank" rel="noreferrer" class="social-icon-link" aria-label="LinkedIn" data-section="LINKEDIN">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://github.com/touseefaa18" target="_blank" rel="noreferrer" class="social-icon-link" aria-label="GitHub" data-section="GITHUB">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+              </svg>
+            </a>
+            <a href="mailto:touseef2605d@aptechgdn.net" class="social-icon-link" aria-label="Email" data-section="EMAIL">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <line x1="7" y1="9" x2="17" y2="9"></line>
+                <line x1="7" y1="13" x2="13" y2="13"></line>
+              </svg>
+            </a>
+            <a href="#github" class="social-icon-link" aria-label="GitHub" data-section="GITHUB">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="home" class="hero-section position-relative d-flex flex-column justify-content-between">
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-ambient-glow" aria-hidden="true"></div>
+
+    <!-- Center Stage: Monumental Bold Typography + Blurred Fade Second Line -->
+    <div class="hero-stage container-fluid px-3 px-md-4 px-xl-5">
+      <div class="row justify-content-center">
+        <div class="col-12 text-center hero-composition">
+          <h1 class="hero-title" aria-label="Explore My Portfolio">
+            <span class="hero-line hero-line-top">
+              <span class="hero-line-inner">EXPLORE MY</span>
+            </span>
+            <span class="hero-line hero-line-blur">
+              <span class="hero-line-inner portfolio-blur-text" data-text="PORTFOLIO">PORTFOLIO</span>
+            </span>
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portrait Layer (Cropped Version Overlapping Blurred PORTFOLIO) -->
+    <div class="hero-portrait-wrap" id="heroPortraitWrap">
+      <div class="hero-portrait-halo" aria-hidden="true"></div>
+      <img
+        src="assets/hero-portrait.png"
+        alt="Monochrome portrait"
+        class="hero-portrait-img img-fluid"
+        id="heroPortraitImg"
+        draggable="false"
+      />
+    </div>
+
+    <!-- Bottom Corner Layout -->
+    <div class="hero-footer container-fluid px-3 px-md-4 px-xl-5 pb-4 pb-lg-5">
+      <div class="row align-items-end justify-content-between g-3">
+        <!-- Bottom Left: DESIGNER EST.2025 + Circular Diagonal Arrow -->
+        <div class="col-6 col-md-4 hero-meta-left">
+          <div class="hero-reveal-item d-inline-flex flex-column align-items-start gap-3">
+            <p class="hero-micro-label mb-0">FRONT-END DEVELOPER IN PROGRESS</p>
+            <button
+              id="replayIntroBtn"
+              type="button"
+              class="hero-arrow-circle"
+              title="Replay Intro Animation"
+              aria-label="Explore / Replay Intro"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="7" x2="17" y2="17"></line>
+                <polyline points="17 8 17 17 8 17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom Right: Left-aligned Bio + Stacked Discipline Links -->
+        <div class="col-6 col-md-4 d-flex justify-content-end hero-meta-right">
+          <div class="hero-right-block text-start hero-reveal-item">
+            <p class="hero-bio-lines mb-4">
+              SOFTWARE ENGINEERING STUDENT<br />
+              BUILDING RESPONSIVE<br />
+              FRONT-END EXPERIENCES
+            </p>
+            <ul class="list-unstyled mb-0 hero-quick-links">
+              <li><a href="#services" data-section="FRONT-END">FRONT-END</a></li>
+              <li><a href="#services" data-section="WEB DESIGN">WEB DESIGN</a></li>
+              <li><a href="#projects" data-section="GENERATIVE AI">GENERATIVE AI</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Status Toast -->
+    <div id="heroToast" class="hero-toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <!-- About: pinned intro (starry backdrop, card expands) -->
+  <section id="about" class="about-intro">
+    <div class="about-sticky">
+      <canvas id="starCanvas" class="about-stars" aria-hidden="true"></canvas>
+      <div class="about-dim" aria-hidden="true"></div>
+
+      <div class="about-card" id="aboutCard">
+        <div class="spot" aria-hidden="true">
+          <div class="spot-beam"></div>
+          <div class="spot-rays"></div>
+          <svg class="spot-figure" viewBox="0 0 120 120" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="40" cy="44" r="8" fill="#fff" stroke="none"/>
+            <path d="M52 54 L76 66 L84 100" stroke-width="13"/>
+            <path d="M76 66 L62 102" stroke-width="11"/>
+            <path d="M54 58 L42 80" stroke-width="7"/>
+          </svg>
+        </div>
+        <div class="about-card-ui">
+          <p class="about-tagline echo">SOFTWARE ENGINEERING STUDENT &amp; ASPIRING FRONT-END DEVELOPER</p>
+          <p class="about-loc">BASED IN KARACHI, PAKISTAN</p>
+          <div class="about-bottom">
+            <div class="about-copy">
+              <p class="about-kicker"><b>EDUCATION &amp; SKILLS</b><span class="about-dash"></span>HDSE &bull; HTML5 &bull; CSS3 &bull; JAVASCRIPT &bull; FIGMA</p>
+              <p class="about-text echo">I AM PURSUING A HIGHER DIPLOMA IN SOFTWARE ENGINEERING AT APTECH PAKISTAN. I ENJOY BUILDING USER-FRIENDLY, RESPONSIVE WEB EXPERIENCES AND CONTINUOUSLY IMPROVING MY FRONT-END DEVELOPMENT SKILLS.</p>
+            </div>
+            <div class="about-btns">
+              <a href="#contact" class="about-btn about-btn-solid" data-section="CONTACT">GET IN TOUCH
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"></polyline></svg>
+              </a>
+              <a href="#services" class="about-btn about-btn-ghost" data-section="SERVICES">SERVICES</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="about-title echo" id="aboutTitle" aria-label="About me">
+        <span class="at-l">ABOUT</span><span class="at-r">ME</span>
+      </h2>
+    </div>
+  </section>
+
+  <!-- Where I've been: horizontal journey -->
+  <section id="experience" class="journey">
+    <div class="journey-sticky">
+      <div class="journey-top">
+        <span class="journey-label" id="journeyLabel">EDUCATION &amp; FOUNDATIONS</span>
+        <span class="journey-bar"><i></i></span>
+      </div>
+      <div class="journey-ghost" id="journeyGhost" aria-hidden="true">SOFTWARE ENGINEERING STUDENT &nbsp; 2026 &nbsp; APTECH PAKISTAN</div>
+
+      <div class="journey-track" id="journeyTrack">
+        <article class="j-panel j-intro">
+          <span class="j-pill">EDUCATION &amp; JOURNEY</span>
+          <h2 class="j-title echo">MY<br />FOUNDATIONS</h2>
+          <p class="j-sub echo">My academic journey and the skills I am developing as a software engineering student.</p>
+        </article>
+
+        <article class="j-panel">
+          <p class="j-meta">JUNE 2026 &mdash; PRESENT</p>
+          <h3 class="j-title j-title-sm echo">HIGHER DIPLOMA<br />IN SOFTWARE ENGINEERING</h3>
+          <p class="j-sub echo">Currently pursuing the Higher Diploma in Software Engineering (HDSE) at Aptech Pakistan.</p>
+          <ul class="j-miles">
+            <li><b>INSTITUTE</b><span class="echo">Aptech Pakistan</span></li>
+            <li><b>FOCUS</b><span class="echo">Software engineering and front-end web development</span></li>
+            <li><b>TOOLS</b><span class="echo">HTML5, CSS3, JavaScript, Bootstrap and jQuery</span></li>
+          </ul>
+        </article>
+
+        <article class="j-panel">
+          <p class="j-meta">AUGUST 2026 &mdash; PRESENT</p>
+          <h3 class="j-title j-title-sm echo">INTERMEDIATE<br />IN COMPUTER SCIENCE</h3>
+          <p class="j-sub echo">Studying Intermediate in Computer Science at Nusrat Bhutto Govt. Boys Degree College, Lyari, Karachi.</p>
+          <ul class="j-miles">
+            <li><b>PREVIOUS EDUCATION</b><span class="echo">Matriculation — Grade A</span></li>
+            <li><b>SCHOOL</b><span class="echo">Noble Grammar Secondary School, Karachi</span></li>
+            <li><b>COMPLETED</b><span class="echo">April 2026</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="journey-tabs">
+        <button type="button" class="j-tab is-active" data-panel="1">HDSE</button>
+        <button type="button" class="j-tab" data-panel="2">INTERMEDIATE</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CV details: skills, languages and recognition -->
+  <section class="cv-details" aria-label="Skills and recognition">
+    <div class="cv-details-inner">
+      <div><span class="cv-label">FRONT-END</span><p>HTML5 · CSS3 · JavaScript · Bootstrap · jQuery</p></div>
+      <div><span class="cv-label">TOOLS &amp; DIGITAL</span><p>Git · GitHub · Figma · SEO Fundamentals · MS Office (Word, Excel, PowerPoint, OneDrive, OneNote)</p></div>
+      <div><span class="cv-label">LANGUAGES</span><p>English · Urdu · Pashto</p></div>
+      <div><span class="cv-label">ACHIEVEMENT</span><p>Selected project participant — Aptech TechWiz 2026, Generative AI category. Teamwork · Communication · Adaptability · Continuous Learning.</p></div>
+    </div>
+  </section>
+
+  <!-- Section 04: Featured projects — curved showcase -->
+  <section id="projects" class="work-featured" aria-label="Featured projects">
+    <div class="project-showcase-head">
+      <span>SELECTED ACADEMIC &amp; PERSONAL PROJECTS</span>
+      <span>SELECTED WORK / 2026</span>
+    </div>
+    <div class="project-carousel" data-project-carousel>
+      <button class="project-arrow project-prev" type="button" aria-label="Previous project">←</button>
+      <div class="project-track" aria-live="polite">
+        <a class="project-panel project-panel-left" href="https://github.com/tanveerjaved364-crypto/Skill-Sprint-Ai-TechWiz-2026" target="_blank" rel="noreferrer" data-project="0" aria-label="Skill-Sprint AI — generates personalized employee onboarding plans from company documents, with Python validation and SQL reporting">
+          <div class="project-art project-art-oil"><span class="art-kicker">APTECH / TECHWIZ 2026</span><strong>SK<span>AI</span></strong><small>AI-GENERATED ONBOARDING PLANS / VALIDATION</small><i class="oil-orb"></i></div>
+          <div class="project-panel-caption"><span>01 / GENERATIVE AI</span><b>Skill-Sprint AI</b></div>
+        </a>
+        <a class="project-panel project-panel-active" href="https://alberto-clock-eight.vercel.app/" target="_blank" rel="noreferrer" data-project="1" aria-label="Explore Alberto Clocks">
+          <div class="project-art project-art-cafe"><span class="art-kicker">APTECH / FIRST-SEMESTER E-PROJECT</span><div class="cafe-scene"><i></i><b></b><em></em></div><strong>Time, crafted<br>with precision.</strong><small>ALBERTO CLOCKS&nbsp; · &nbsp;WATCH E-COMMERCE WEBSITE</small><span class="art-cta">VIEW LIVE PROJECT ↗</span></div>
+          <div class="project-panel-caption"><span>02 / E-COMMERCE</span><b>Alberto Clocks</b></div>
+        </a>
+        <a class="project-panel project-panel-right" href="#home" data-project="2" aria-label="Alucard personal portfolio">
+          <div class="project-art project-art-echo"><span class="art-kicker">PERSONAL / WEB PORTFOLIO</span><strong>ALU<span>CARD.</span></strong><div class="echo-lines"></div><small>FRONT-END DEVELOPMENT / HTML · CSS · JAVASCRIPT</small></div>
+          <div class="project-panel-caption"><span>03 / PERSONAL PORTFOLIO</span><b>Alucard Portfolio</b></div>
+        </a>
+      </div>
+      <button class="project-arrow project-next" type="button" aria-label="Next project">→</button>
+    </div>
+    <div class="project-carousel-bottom"><span>DRAG / CLICK TO EXPLORE</span><div class="project-pagination"><button class="is-active" type="button" aria-label="Show project one" data-project-dot="0"></button><button type="button" aria-label="Show project two" data-project-dot="1"></button><button type="button" aria-label="Show project three" data-project-dot="2"></button></div><span>DESIGN &nbsp; / &nbsp; DEVELOPMENT</span></div>
+  </section>
+
+  <!-- Section 05: Landing pages — six-panel hexagonal orbit -->
+  <section id="landing-pages" class="landing-work" aria-label="Landing page experiments">
+    <div class="landing-topline"><span>VISUAL CONCEPT STUDIES / DIGITAL WORLDS</span><span>PERSONAL DESIGN EXPLORATIONS — 2026</span></div>
+    <div class="landing-heading"><span>LANDING PAGES</span><span class="landing-count">A COLLECTION OF DIGITAL WORLDS</span></div>
+    <div class="landing-composition">
+      <div class="works-orbit" data-works-orbit>
+        <div class="orbit-hex-outline" aria-hidden="true"></div>
+        <div class="orbit-center"><span>WORKS</span><strong>'26</strong><i>DESIGN EXPERIMENTS</i></div>
+        <article class="orbit-card orbit-card-a" data-orbit-card="0"><div class="orbit-preview preview-a"><span class="preview-top">OBJECTS / IN LIGHT</span><b>OIL.</b><small>FORM / FUNCTION / FUTURE</small></div></article>
+        <article class="orbit-card orbit-card-b" data-orbit-card="1"><div class="orbit-preview preview-b"><span class="preview-top">MAISON COLLECTION</span><b>Maison<br>Interiors</b><small>SPACES THAT TELL A STORY</small></div></article>
+        <article class="orbit-card orbit-card-c" data-orbit-card="2"><div class="orbit-preview preview-c"><span class="preview-top">ECHO — CREATIVE STUDIO</span><b>ECHO.</b><small>MAKE SOME NOISE</small></div></article>
+        <article class="orbit-card orbit-card-d" data-orbit-card="3"><div class="orbit-preview preview-d"><span class="preview-top">SHN / ESSENTIALS</span><b>LESS,<br>BUT BETTER.</b><small>OBJECTS FOR EVERY DAY</small></div></article>
+        <article class="orbit-card orbit-card-e" data-orbit-card="4"><div class="orbit-preview preview-e"><span class="preview-top">JULIAN VANCE / 2026</span><b>THE ART<br>OF SEEING.</b><small>PHOTOGRAPHER &amp; VISUAL ARTIST</small></div></article>
+        <article class="orbit-card orbit-card-f" data-orbit-card="5"><div class="orbit-preview preview-f"><span class="preview-top">STUDIO / DIGITAL</span><b>Crafting<br>Tomorrow.</b><small>IDEAS INTO EXPERIENCES</small></div></article>
+      </div>
+      <aside class="landing-index"><span>INDEX / 06</span><p>01&nbsp; OIL — OBJECTS<br>02&nbsp; MAISON — INTERIORS<br>03&nbsp; ECHO — CULTURE<br>04&nbsp; SHN — FASHION<br>05&nbsp; JULIAN — PORTFOLIO<br>06&nbsp; STUDIO — DIGITAL</p><small>CONCEPT / DESIGN / INTERACTION</small></aside>
+    </div>
+    <div class="landing-footer"><span>CONCEPTS / INTERACTION / VISUAL STORYTELLING</span><div class="landing-mini-strip"><i></i><i></i><i></i><i></i><i></i><i></i></div><span>SCROLL TO EXPLORE ↓</span></div>
+  </section>
+
+  <!-- Section 06: Services -->
+  <section id="services" class="service-section">
+    <div class="service-inner">
+      <div class="service-overline"><span>WHAT I CAN DO</span><span>CAPABILITIES / 2026</span></div>
+      <div class="service-title-wrap">
+        <h2>THE SERVICES WE PROVIDE</h2>
+        <p>CREATIVE THINKING AND TECHNICAL EXECUTION, CONNECTED THROUGH A SHARED FOCUS ON DETAIL, FUNCTION AND FEELING.</p>
+      </div>
+      <div class="service-list">
+        <article class="service-item">
+          <button class="service-trigger" type="button" aria-expanded="false"><span>01</span><strong>WEB DESIGN</strong><i>+</i></button>
+          <div class="service-detail"><p>Thoughtful, responsive interfaces that give every brand a distinct digital voice.</p><div class="service-tags"><span>UI / UX</span><span>WIREFRAMING</span><span>PROTOTYPING</span><span>FIGMA</span></div></div>
+        </article>
+        <article class="service-item">
+          <button class="service-trigger" type="button" aria-expanded="false"><span>02</span><strong>FRONT-END DEVELOPMENT</strong><i>+</i></button>
+          <div class="service-detail"><p>Fast, accessible and responsive websites built with clean structure and purposeful interactions.</p><div class="service-tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>BOOTSTRAP</span></div></div>
+        </article>
+        <article class="service-item">
+          <button class="service-trigger" type="button" aria-expanded="false"><span>03</span><strong>INTERACTION & MOTION</strong><i>+</i></button>
+          <div class="service-detail"><p>Subtle motion systems and scroll-led moments that make an experience feel considered.</p><div class="service-tags"><span>MICRO-INTERACTIONS</span><span>SCROLL ANIMATION</span><span>JQUERY</span></div></div>
+        </article>
+        <article class="service-item">
+          <button class="service-trigger" type="button" aria-expanded="false"><span>04</span><strong>BRAND & DIGITAL PRESENCE</strong><i>+</i></button>
+          <div class="service-detail"><p>A consistent visual language across your website, content and digital touchpoints.</p><div class="service-tags"><span>VISUAL DIRECTION</span><span>LANDING PAGES</span><span>SEO BASICS</span></div></div>
+        </article>
+      </div>
+      <div class="service-note"><span>HAVE A PROJECT IN MIND?</span><a href="#contact">LET'S MAKE IT REAL ↗</a></div>
+    </div>
+  </section>
+
+  <!-- Section 07: Contact / Footer -->
+  <footer id="contact" class="contact-footer">
+    <div class="contact-top"><span>SOFTWARE ENGINEERING STUDENT</span><span>BASED IN KARACHI, PAKISTAN</span></div>
+    <div class="contact-center">
+      <p>HAVE AN IDEA? LET'S MAKE IT HAPPEN.</p>
+      <h2>LET'S TALK<span>.</span></h2>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/muhammad-touseef-khan-5288a0438/" target="_blank" rel="noreferrer">LINKEDIN</a>
+        <a href="https://github.com/touseefaa18" target="_blank" rel="noreferrer">GITHUB</a>
+        <a href="mailto:touseef2605d@aptechgdn.net">EMAIL</a>
+        <a class="contact-cta" href="mailto:touseef2605d@aptechgdn.net">CONTACT ME ↗</a>
+      </div>
+    </div>
+    <div class="contact-bottom"><span>© 2026 ALUCARD. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO TOP ↑</a><span>DESIGNED WITH INTENTION.</span></div>
+  </footer>
+
+  <!-- jQuery 3.7.1 -->
+  <script
+    src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Bootstrap 5.3.3 Bundle JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Vanilla JS + jQuery Interactions -->
+  <script src="js/main.js"></script>
+</body>
+</html>
